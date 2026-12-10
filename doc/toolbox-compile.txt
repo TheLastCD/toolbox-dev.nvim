@@ -1,0 +1,29 @@
+*toolbox-compile.txt*  Build projects inside a Toolbox container
+
+INTRODUCTION                                      *toolbox-compile*
+
+This plugin compiles CMake, Make, and SCons projects in a Toolbox container.
+
+COMMANDS                                          *toolbox-compile-commands*
+
+:ToolboxCompile [method] [container] [args...]  *:ToolboxCompile*
+  Compile with cmake, make, or scons. With no method, the build system is
+  detected from CMakeLists.txt, Makefile, or SConstruct.
+
+:ToolboxCMake [container] [args...]             *:ToolboxCMake*
+:ToolboxMake [container] [args...]              *:ToolboxMake*
+:ToolboxSCons [container] [args...]             *:ToolboxSCons*
+
+CONFIGURATION                                     *toolbox-compile-config*
+
+lua require("toolbox_compile").setup({})
+
+container        Toolbox container name. nil uses the default container.
+build_dir        CMake build directory.
+float            Open live output in a floating terminal.
+float_width      Floating window width as a fraction of editor width.
+float_height     Floating window height as a fraction of editor height.
+close_on_success Close the floating window automatically after success.
+cmake_args       Extra arguments passed to CMake configure.
+make_args        Extra arguments passed to Make.
+scons_args       Extra arguments passed to SCons.

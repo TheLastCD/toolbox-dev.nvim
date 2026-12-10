@@ -1,0 +1,8 @@
+:ToolboxCMake	toolbox-compile.txt	/*:ToolboxCMake*
+:ToolboxCompile	toolbox-compile.txt	/*:ToolboxCompile*
+:ToolboxMake	toolbox-compile.txt	/*:ToolboxMake*
+:ToolboxSCons	toolbox-compile.txt	/*:ToolboxSCons*
+toolbox-compile	toolbox-compile.txt	/*toolbox-compile*
+toolbox-compile-commands	toolbox-compile.txt	/*toolbox-compile-commands*
+toolbox-compile-config	toolbox-compile.txt	/*toolbox-compile-config*
+toolbox-compile.txt	toolbox-compile.txt	/*toolbox-compile.txt*
